@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Data (regenerable via ingest.py)
+data/
+
+# LaTeX intermediates
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Agent config
+.opencode/
+
+# Course material (not own work)
+DSCI_551_Fall_2026_Course_Project_Guidelines.docx.pdf
